@@ -14,13 +14,14 @@
       ],
       "enabled": false
     },
-    // Do not casually bump runtime dependencies in gemspec to preserve minimum supported versions
+    // Widen gemspec bounds instead of disabling or bumping them so oldest tests keep working
+    // while allowing newer major versions and root Gemfile.lock updates.
     {
-      "description": "Disable casual updates in gemspec to preserve minimum supported versions",
-      "matchFileNames": [
-        "**/*.gemspec"
+      "description": "Widen gemspec version ranges to keep minimum supported versions",
+      "matchManagers": [
+        "gemspec"
       ],
-      "enabled": false
+      "rangeStrategy": "widen"
     }
   ]
 }
