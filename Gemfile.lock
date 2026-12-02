@@ -63,7 +63,7 @@ GEM
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
     ruby-progressbar (1.13.0)
-    test-unit (3.7.8)
+    test-unit (3.7.9)
       power_assert
     test-unit-ruby-core (1.0.16)
       test-unit (>= 3.7.2)
@@ -84,7 +84,7 @@ DEPENDENCIES
   rake (~> 13.4.2)
   rubocop (= 1.92.2)
   rubocop-rake (= 0.7.1)
-  test-unit (~> 3.7.8)
+  test-unit (~> 3.7.9)
   test-unit-ruby-core (~> 1.0, >= 1.0.16)
   warning (~> 1.6.0)
 

@@ -13,7 +13,7 @@ group :development do
 end
 
 group :test do
-  gem 'test-unit', '~> 3.7.8'
+  gem 'test-unit', '~> 3.7.9'
   gem 'test-unit-ruby-core', '~> 1.0', '>= 1.0.16'
   gem 'warning', '~> 1.6.0'
 
