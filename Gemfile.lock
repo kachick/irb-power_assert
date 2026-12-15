@@ -24,7 +24,7 @@ GEM
     parser (3.3.13.0)
       ast (~> 2.4.1)
       racc
-    power_assert (3.1.0)
+    power_assert (3.1.1)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
@@ -80,7 +80,7 @@ PLATFORMS
 DEPENDENCIES
   irb (= 1.19.0)
   irb-power_assert!
-  power_assert (= 3.1.0)
+  power_assert (= 3.1.1)
   rake (~> 13.4.2)
   rubocop (= 1.92.2)
   rubocop-rake (= 0.7.1)
