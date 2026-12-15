@@ -18,5 +18,5 @@ group :test do
   gem 'warning', '~> 1.6.0'
 
   gem 'irb', '1.19.0'
-  gem 'power_assert', '3.1.0'
+  gem 'power_assert', '3.1.1'
 end
