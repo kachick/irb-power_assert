@@ -2,11 +2,19 @@ name: 🤖👌🤖
 
 permissions:
   contents: read
+  pull-requests: read # Required by reusable-automerge.yml plan step
+  checks: read # Required by reusable-automerge.yml plan step
+  statuses: read # Required by reusable-automerge.yml plan step
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 on:
   schedule:
     # 12 is not strict; it comes from: `gh api repos/:owner/:repo --jq '.id % 60'`
     - cron: '12 */6 * * *'
+      timezone: 'Asia/Tokyo'
   workflow_dispatch:
 
 jobs:
